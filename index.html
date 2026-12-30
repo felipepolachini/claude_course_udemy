@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cursos de Rodrigo Macedo na Udemy sobre inteligência artificial, Python, automação e segurança.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Rodrigo Macedo | Cursos na Udemy">
+    <meta property="og:description" content="Cursos de Rodrigo Macedo na Udemy sobre inteligência artificial, Python, automação e segurança.">
+    <!-- Ao publicar, incluir a imagem com o endereço completo do site:
+         <meta property="og:image" content="https://SEU-SITE/img/compartilhar.jpg"> -->
+    <title>Rodrigo Macedo | Cursos na Udemy</title>
+    <link rel="preload" href="fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/style.css">
+    <script>document.documentElement.classList.add("js");</script>
+    <script src="js/catalogo.js" defer></script>
+</head>
+<body>
+    <!-- Os trechos entre marcadores "gerado:" vêm de cursos_udemy.json e perfil_udemy.json.
+         Não edite à mão: rode "node gerar.js". -->
+
+    <header class="topo">
+        <div class="container topo-conteudo">
+            <a class="marca" href="#inicio">Rodrigo Macedo</a>
+            <nav aria-label="Principal">
+                <a href="#cursos">Cursos</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#contato">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="abertura" id="inicio">
+            <div class="container abertura-conteudo">
+                <div class="apresentacao">
+                    <img class="retrato" src="capa.jpg" alt="" width="200" height="200">
+                    <div>
+                        <h1>Aprenda IA, Python e automação criando projetos</h1>
+                        <p><!-- gerado:resumo -->56 cursos na Udemy, 866 horas de aula e mais de 111 mil matrículas.<!-- /gerado:resumo --></p>
+                    </div>
+                </div>
+                <form class="busca so-js" role="search">
+                    <label class="so-leitor" for="busca">Buscar curso ou ferramenta</label>
+                    <input id="busca" type="search" placeholder="Buscar curso ou ferramenta" autocomplete="off" enterkeyhint="search">
+                </form>
+            </div>
+        </section>
+
+        <section class="container catalogo" id="cursos">
+            <button class="botao-contorno abrir-filtros so-js" type="button" aria-expanded="false" aria-controls="filtros">Filtrar cursos</button>
+
+            <form class="filtros so-js" id="filtros" aria-label="Filtros">
+<!-- gerado:filtros -->
+<fieldset>
+    <legend>Tema</legend>
+    <label><input type="checkbox" name="tema" value="Agentes e IA generativa"><span>Agentes e IA generativa</span><span class="total">16</span></label>
+    <label><input type="checkbox" name="tema" value="Programar com IA"><span>Programar com IA</span><span class="total">10</span></label>
+    <label><input type="checkbox" name="tema" value="Automação"><span>Automação</span><span class="total">7</span></label>
+    <label><input type="checkbox" name="tema" value="Python, web e dados"><span>Python, web e dados</span><span class="total">6</span></label>
+    <label><input type="checkbox" name="tema" value="IA local"><span>IA local</span><span class="total">5</span></label>
+    <label><input type="checkbox" name="tema" value="Segurança e monitoramento"><span>Segurança e monitoramento</span><span class="total">5</span></label>
+    <label><input type="checkbox" name="tema" value="Negócios e governança"><span>Negócios e governança</span><span class="total">7</span></label>
+</fieldset>
+<fieldset>
+    <legend>Idioma</legend>
+    <label><input type="checkbox" name="idioma" value="Português"><span>Português</span><span class="total">50</span></label>
+    <label><input type="checkbox" name="idioma" value="Espanhol"><span>Espanhol</span><span class="total">3</span></label>
+    <label><input type="checkbox" name="idioma" value="Inglês"><span>Inglês</span><span class="total">1</span></label>
+    <label><input type="checkbox" name="idioma" value="Alemão"><span>Alemão</span><span class="total">1</span></label>
+    <label><input type="checkbox" name="idioma" value="Francês"><span>Francês</span><span class="total">1</span></label>
+</fieldset>
+<fieldset>
+    <legend>Nível</legend>
+    <label><input type="checkbox" name="nivel" value="Todos os níveis"><span>Todos os níveis</span><span class="total">50</span></label>
+    <label><input type="checkbox" name="nivel" value="Iniciante"><span>Iniciante</span><span class="total">3</span></label>
+    <label><input type="checkbox" name="nivel" value="Intermediário"><span>Intermediário</span><span class="total">3</span></label>
+</fieldset>
+<!-- /gerado:filtros -->
+                <button class="botao ver-resultados" type="submit">Ver cursos</button>
+            </form>
+
+            <div class="resultados">
+                <div class="barra">
+                    <h2 id="contagem" role="status" tabindex="-1"><!-- gerado:contagem -->56 cursos<!-- /gerado:contagem --></h2>
+                    <button class="limpar" type="button" hidden>Limpar filtros</button>
+                    <label class="ordenar so-js">Ordenar por
+                        <select id="ordem">
+                            <option value="alunos">Mais alunos</option>
+                            <option value="nota">Melhor avaliados</option>
+                            <option value="atualizado">Atualizados há pouco</option>
+                        </select>
+                    </label>
+                </div>
+                <ul class="lista-cursos">
+<!-- gerado:cursos -->
+<li class="curso" data-tema="Programar com IA" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="19959" data-nota="4.5204" data-atualizado="2026-12-25" data-busca="Formação Claude Code 2027: Domine o Ecossistema Claude Percorre as ferramentas do Claude, com foco no Claude Code, e usa projetos para ensinar automação, agentes e desenvolvimento guiado por especificação. Programar com IA Claude Code SDD uso gratuito com Ollama conectores Skills Cowork">
+    <img class="capa" src="capas/01-formacao-desenvolvedor-ia-com-agentes-claude-code-e-codex.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/formacao-desenvolvedor-ia-com-agentes-claude-code-e-codex/">Formação Claude Code 2027: Domine o Ecossistema Claude</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,5</span> (2.737<span class="so-leitor"> avaliações</span>), 41 h</p>
+    <p>Programar com IA</p>
+</li>
+<li class="curso" data-tema="Automação" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="18237" data-nota="4.6693" data-atualizado="2026-12-24" data-busca="Formação Automação com Inteligência Artificial 2027 com n8n Curso extenso de n8n para negócios, da instalação em servidor próprio aos agentes que consultam bancos de dados e respondem em mensageiros. Automação Fundamentos hospedagem em VPS agentes RAG e MCP">
+    <img class="capa" src="capas/03-automacao-e-criacao-de-agentes-de-ia-com-n8n-n8n-completo.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/automacao-e-criacao-de-agentes-de-ia-com-n8n-n8n-completo/">Formação Automação com Inteligência Artificial 2027 com n8n</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,7</span> (2.495<span class="so-leitor"> avaliações</span>), 78 h</p>
+    <p>Automação</p>
+</li>
+<li class="curso" data-tema="Agentes e IA generativa" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="14888" data-nota="4.4713" data-atualizado="2026-12-24" data-busca="Formação Engenheiro de IA Generativa 2027: IA na Prática Trilha ampla para trabalhar com IA generativa: começa no Python e chega a agentes, RAG e os principais frameworks de orquestração. Agentes e IA generativa Python prompts e modelos agentes e avaliação orquestradores">
+    <img class="capa" src="capas/02-formacao-engenheiro-de-ia-generativa-ia-na-pratica.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/formacao-engenheiro-de-ia-generativa-ia-na-pratica/">Formação Engenheiro de IA Generativa 2027: IA na Prática</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,5</span> (1.693<span class="so-leitor"> avaliações</span>), 65 h</p>
+    <p>Agentes e IA generativa</p>
+</li>
+<li class="curso" data-tema="Agentes e IA generativa" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="10815" data-nota="4.4816" data-atualizado="2026-12-24" data-busca="Crie Rápido Agentes de IA Do Zero ao Avançado - AI Agents Mostra como construir agentes com várias ferramentas do mercado, tanto em código Python quanto em low-code. Agentes e IA generativa Python prompts Claude Code LangChain e LangGraph">
+    <img class="capa" src="capas/04-desenvolvimento-de-agentes-de-ia-do-zero-ao-avancado.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/desenvolvimento-de-agentes-de-ia-do-zero-ao-avancado/">Crie Rápido Agentes de IA Do Zero ao Avançado - AI Agents</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,5</span> (1.213<span class="so-leitor"> avaliações</span>), 48 h</p>
+    <p>Agentes e IA generativa</p>
+</li>
+<li class="curso" data-tema="Python, web e dados" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="6679" data-nota="4.7470" data-atualizado="2026-10-12" data-busca="Python Desenvolvedor 2026 Do Zero a Inteligência Artificial O maior curso do catálogo: cobre a linguagem, os principais frameworks web, interfaces gráficas, dados e uma introdução a LLMs. Python, web e dados Tkinter Flet FastAPI Streamlit Dash Flask Django REST PyTest">
+    <img class="capa" src="capas/07-python-desenvolvedor-do-zero-ao-avancado-projetos-praticos.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/python-desenvolvedor-do-zero-ao-avancado-projetos-praticos/">Python Desenvolvedor 2026 Do Zero a Inteligência Artificial</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,8</span> (1.128<span class="so-leitor"> avaliações</span>), 135 h</p>
+    <p>Python, web e dados</p>
+</li>
+<li class="curso" data-tema="Segurança e monitoramento" data-idioma="Português" data-nivel="Iniciante" data-alunos="3002" data-nota="4.7907" data-atualizado="2025-10-05" data-busca="Técnicas de Invasão com Kali Linux Introdução ao teste de invasão com Kali Linux, com laboratórios para praticar em ambientes preparados para isso. Segurança e monitoramento Reconhecimento web sniffers laboratórios CTF Python">
+    <img class="capa" src="capas/12-tecnicas-de-invasao-com-kali-linux.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/tecnicas-de-invasao-com-kali-linux/">Técnicas de Invasão com Kali Linux</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,8</span> (457<span class="so-leitor"> avaliações</span>), 20 h</p>
+    <p>Segurança e monitoramento</p>
+</li>
+<li class="curso" data-tema="Python, web e dados" data-idioma="Português" data-nivel="Iniciante" data-alunos="2900" data-nota="4.5896" data-atualizado="2026-01-25" data-busca="Desenvolvimento Web com Flask Curso completo de Flask para iniciantes: rotas, templates, formulários e APIs com autenticação. Python, web e dados">
+    <img class="capa" src="capas/29-desenvolvimento-web-com-flask.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/desenvolvimento-web-com-flask/">Desenvolvimento Web com Flask</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,6</span> (582<span class="so-leitor"> avaliações</span>), 48 h</p>
+    <p>Python, web e dados</p>
+</li>
+<li class="curso" data-tema="Agentes e IA generativa" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="2753" data-nota="4.6735" data-atualizado="2026-10-27" data-busca="Langchain: Crie Agentes de IA e Apps com LLMs e LlamaIndex Desenvolvimento de chatbots e agentes com LangChain, incluindo function calling, RAG, imagens e áudio. Agentes e IA generativa">
+    <img class="capa" src="capas/19-langchain-desenvolva-agentes-e-aplicacoes-ia-com-llms.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/langchain-desenvolva-agentes-e-aplicacoes-ia-com-llms/">Langchain: Crie Agentes de IA e Apps com LLMs e LlamaIndex</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,7</span> (293<span class="so-leitor"> avaliações</span>), 37 h</p>
+    <p>Agentes e IA generativa</p>
+</li>
+<li class="curso" data-tema="Automação" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="2611" data-nota="4.5984" data-atualizado="2026-12-03" data-busca="Python do Zero à Automação com N8N Python voltado a tarefas repetitivas: planilhas, PDFs, emails, APIs e um assistente de voz, com n8n como complemento. Automação">
+    <img class="capa" src="capas/28-python-do-zero-a-automacao-com-n8n.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/python-do-zero-a-automacao-com-n8n/">Python do Zero à Automação com N8N</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,6</span> (237<span class="so-leitor"> avaliações</span>), 30 h</p>
+    <p>Automação</p>
+</li>
+<li class="curso" data-tema="Programar com IA" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="2371" data-nota="4.5988" data-atualizado="2026-11-16" data-busca="Formação Desenvolvedor IA No Code: Lovable, n8n, Supabase Para criar aplicações completas quase sem programar: telas no Lovable, dados no Supabase e automações no n8n. Programar com IA Lovable pagamentos n8n em VPS NocoDB Agent Builder Cowork">
+    <img class="capa" src="capas/10-formacao-desenvolvedor-ia-full-stack-lovable-n8n-supabase.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/formacao-desenvolvedor-ia-full-stack-lovable-n8n-supabase/">Formação Desenvolvedor IA No Code: Lovable, n8n, Supabase</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,6</span> (319<span class="so-leitor"> avaliações</span>), 23 h</p>
+    <p>Programar com IA</p>
+</li>
+<li class="curso" data-tema="Python, web e dados" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="2358" data-nota="4.6082" data-atualizado="2026-12-18" data-busca="Análise de Dados com Python e Pandas: do Zero ao Dashboard Leva o iniciante da primeira linha de Python até um painel de vendas publicado, passando por limpeza de dados, estatística e gráficos. Python, web e dados NumPy Pandas estudo de churn visualização dashboard bancos">
+    <img class="capa" src="capas/06-analise-de-dados-com-python-e-pandas.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/analise-de-dados-com-python-e-pandas/">Análise de Dados com Python e Pandas: do Zero ao Dashboard</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,6</span> (325<span class="so-leitor"> avaliações</span>), 28 h</p>
+    <p>Python, web e dados</p>
+</li>
+<li class="curso" data-tema="Automação" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="2131" data-nota="4.6546" data-atualizado="2026-10-13" data-busca="Crie Agentes de IA no WhatsApp com N8N e Evolution API Foca em atendimento por WhatsApp e Telegram com n8n e Evolution API, inclusive instalação em VPS e uso de Redis. Automação">
+    <img class="capa" src="capas/21-n8n-automacao-facil-e-rapida-de-whatsapp-e-telegram-com-n8n.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/n8n-automacao-facil-e-rapida-de-whatsapp-e-telegram-com-n8n/">Crie Agentes de IA no WhatsApp com N8N e Evolution API</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,7</span> (279<span class="so-leitor"> avaliações</span>), 14 h</p>
+    <p>Automação</p>
+</li>
+<li class="curso" data-tema="Agentes e IA generativa" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="2065" data-nota="4.6089" data-atualizado="2026-11-16" data-busca="Agentes de IA - Princípios e Fundamentos Introdução conceitual e curta: o que é um agente de IA, como é sua arquitetura e no que difere de outras tecnologias. Agentes e IA generativa">
+    <img class="capa" src="capas/51-agentes-de-ia.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/agentes-de-ia/">Agentes de IA - Princípios e Fundamentos</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,6</span> (572<span class="so-leitor"> avaliações</span>), 2 h</p>
+    <p>Agentes e IA generativa</p>
+</li>
+<li class="curso" data-tema="Programar com IA" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="1821" data-nota="4.4880" data-atualizado="2026-10-13" data-busca="Domine a Programação com IA. Cursor AI do Zero Ensina o editor Cursor em sete projetos, explorando chat, agentes e boas práticas de programação assistida. Programar com IA">
+    <img class="capa" src="capas/26-dominando-cursor-ai-chat-agents-mcp-llm.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/dominando-cursor-ai-chat-agents-mcp-llm/">Domine a Programação com IA. Cursor AI do Zero</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,5</span> (228<span class="so-leitor"> avaliações</span>), 6 h</p>
+    <p>Programar com IA</p>
+</li>
+<li class="curso" data-tema="Agentes e IA generativa" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="1804" data-nota="4.8076" data-atualizado="2026-12-07" data-busca="LangGraph: Crie Agentes de IA e Apps com LLMs Aprofunda o LangGraph: fluxos em grafo, memória, supervisão humana e sistemas com vários agentes. Agentes e IA generativa Estado persistência human in the loop streaming MCP RAG guardrails">
+    <img class="capa" src="capas/09-langgraph-crie-agentes-de-ia-e-apps-com-llms.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/langgraph-crie-agentes-de-ia-e-apps-com-llms/">LangGraph: Crie Agentes de IA e Apps com LLMs</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,8</span> (204<span class="so-leitor"> avaliações</span>), 28 h</p>
+    <p>Agentes e IA generativa</p>
+</li>
+<li class="curso" data-tema="Python, web e dados" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="1762" data-nota="4.6742" data-atualizado="2025-10-05" data-busca="Desenvolvendo Dashboards no Python com Streamlit e Dash Criação de painéis em Python com duas bibliotecas, Streamlit e Dash, do tratamento dos dados à publicação. Python, web e dados">
+    <img class="capa" src="capas/38-desenvolvendo-dashboards-em-python.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/desenvolvendo-dashboards-em-python/">Desenvolvendo Dashboards no Python com Streamlit e Dash</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,7</span> (327<span class="so-leitor"> avaliações</span>), 25 h</p>
+    <p>Python, web e dados</p>
+</li>
+<li class="curso" data-tema="Agentes e IA generativa" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="1512" data-nota="4.3136" data-atualizado="2026-12-03" data-busca="CrewAI: Crie Multi-Agentes de IA Do Zero ao Avançado Construção de equipes de agentes com CrewAI, configuradas em YAML, com ferramentas próprias e publicação. Agentes e IA generativa">
+    <img class="capa" src="capas/23-crewai-crie-sistemas-multi-agents-do-zero-ao-avancado.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/crewai-crie-sistemas-multi-agents-do-zero-ao-avancado/">CrewAI: Crie Multi-Agentes de IA Do Zero ao Avançado</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,3</span> (158<span class="so-leitor"> avaliações</span>), 11 h</p>
+    <p>Agentes e IA generativa</p>
+</li>
+<li class="curso" data-tema="Agentes e IA generativa" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="1417" data-nota="4.4164" data-atualizado="2026-11-16" data-busca="Gemini Prático - Crie Apps, Vídeos com Veo 3 e Gemini CLI Passeio prático pelas ferramentas de IA do Google: apps no Canvas, vídeos no Veo 3 e Flow, imagens no Whisk e a CLI. Agentes e IA generativa">
+    <img class="capa" src="capas/33-gemini-pratico-crie-apps-jogos-videos-com-canvas-e-veo-3.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/gemini-pratico-crie-apps-jogos-videos-com-canvas-e-veo-3/">Gemini Prático - Crie Apps, Vídeos com Veo 3 e Gemini CLI</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,4</span> (198<span class="so-leitor"> avaliações</span>), 5 h</p>
+    <p>Agentes e IA generativa</p>
+</li>
+<li class="curso" data-tema="Agentes e IA generativa" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="1292" data-nota="4.1729" data-atualizado="2026-11-16" data-busca="MCP &amp; FastMCP: Do Zero a 3 Projetos. Integração com Cursor Explica o protocolo MCP e como criar servidores e clientes, com três projetos e integração ao Cursor. Agentes e IA generativa">
+    <img class="capa" src="capas/30-mcp-rapido-e-pratico-tudo-que-voce-precisa-saber-em-1-dia.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/mcp-rapido-e-pratico-tudo-que-voce-precisa-saber-em-1-dia/">MCP &amp; FastMCP: Do Zero a 3 Projetos. Integração com Cursor</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,1</span> (129<span class="so-leitor"> avaliações</span>), 7 h</p>
+    <p>Agentes e IA generativa</p>
+</li>
+<li class="curso" data-tema="Agentes e IA generativa" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="1226" data-nota="4.6319" data-atualizado="2026-12-15" data-busca="Aprenda Python do Zero Criando 10 Projetos de IA Generativa Ensina Python a iniciantes por meio de dez projetos com IA generativa, entre chatbots, voz e conversa com PDFs. Agentes e IA generativa Python OpenAI LangChain RAG ChatPDF Cursor Agno">
+    <img class="capa" src="capas/15-aprenda-python-do-zero-criando-projetos-de-ia-generativa.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/aprenda-python-do-zero-criando-projetos-de-ia-generativa/">Aprenda Python do Zero Criando 10 Projetos de IA Generativa</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,6</span> (130<span class="so-leitor"> avaliações</span>), 31 h</p>
+    <p>Agentes e IA generativa</p>
+</li>
+<li class="curso" data-tema="Automação" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="1035" data-nota="4.5275" data-atualizado="2026-10-13" data-busca="Aprenda Rápido Automação e Vibe Coding com n8n e Lovable Combina Lovable nas telas e n8n na lógica para desenvolver quatro projetos completos com apoio da OpenAI. Automação">
+    <img class="capa" src="capas/24-aprenda-rapido-automacao-e-vibe-coding-com-n8n-e-lovable.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/aprenda-rapido-automacao-e-vibe-coding-com-n8n-e-lovable/">Aprenda Rápido Automação e Vibe Coding com n8n e Lovable</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,5</span> (137<span class="so-leitor"> avaliações</span>), 8 h</p>
+    <p>Automação</p>
+</li>
+<li class="curso" data-tema="Python, web e dados" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="921" data-nota="4.5453" data-atualizado="2026-10-13" data-busca="Desenvolvedor Go (Golang) - Aprenda a partir do Zero Fundamentos da linguagem Go, com funções, pacotes, acesso a banco de dados e criação de APIs REST. Python, web e dados">
+    <img class="capa" src="capas/52-go-golang-desenvolvedor-do-zero-ao-avancado.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/go-golang-desenvolvedor-do-zero-ao-avancado/">Desenvolvedor Go (Golang) - Aprenda a partir do Zero</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,5</span> (126<span class="so-leitor"> avaliações</span>), 11 h</p>
+    <p>Python, web e dados</p>
+</li>
+<li class="curso" data-tema="Agentes e IA generativa" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="816" data-nota="4.8096" data-atualizado="2025-10-03" data-busca="Dominando o DeepSeek: Integração de IA, App Web e Deploy Uso do DeepSeek R1 localmente e via serviços externos, com LangChain e um app Streamlit publicado. Agentes e IA generativa">
+    <img class="capa" src="capas/31-dominando-o-deepseek.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/dominando-o-deepseek/">Dominando o DeepSeek: Integração de IA, App Web e Deploy</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,9</span> (51<span class="so-leitor"> avaliações</span>), 11 h</p>
+    <p>Agentes e IA generativa</p>
+</li>
+<li class="curso" data-tema="Agentes e IA generativa" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="741" data-nota="4.7352" data-atualizado="2025-10-03" data-busca="Inteligência Artifical Aplicada em Python Visão computacional e linguagem natural em Python, com reconhecimento facial e rastreamento de mãos e rosto. Agentes e IA generativa">
+    <img class="capa" src="capas/34-python-ia-aplicacoes-em-visao-computacional.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/python-ia-aplicacoes-em-visao-computacional/">Inteligência Artifical Aplicada em Python</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,8</span> (57<span class="so-leitor"> avaliações</span>), 20 h</p>
+    <p>Agentes e IA generativa</p>
+</li>
+<li class="curso" data-tema="IA local" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="643" data-nota="4.6177" data-atualizado="2026-12-11" data-busca="Formação LLM Local: Ollama, LM Studio e Hugging Face Ensina a rodar modelos abertos no próprio computador, sem pagar API e sem enviar seus dados para fora. IA local Hugging Face LM Studio Ollama OpenCode Electron Gradio">
+    <img class="capa" src="capas/08-ollama-lm-studio-hugging-face-llm-local-ia.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/ollama-lm-studio-hugging-face-llm-local-ia/">Formação LLM Local: Ollama, LM Studio e Hugging Face</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,6</span> (63<span class="so-leitor"> avaliações</span>), 17 h</p>
+    <p>IA local</p>
+</li>
+<li class="curso" data-tema="Automação" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="575" data-nota="4.4789" data-atualizado="2026-10-13" data-busca="n8n Rápido e Prático para Automação na Produção de Vídeos Automação da produção de vídeos com n8n, ligando Fal AI, Sora 2 e outros modelos a um servidor próprio. Automação">
+    <img class="capa" src="capas/36-n8n-rapido-e-pratico.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/n8n-rapido-e-pratico/">n8n Rápido e Prático para Automação na Produção de Vídeos</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,4</span> (34<span class="so-leitor"> avaliações</span>), 5 h</p>
+    <p>Automação</p>
+</li>
+<li class="curso" data-tema="Python, web e dados" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="539" data-nota="4.5380" data-atualizado="2025-10-04" data-busca="Flask Bootcamp - Crie Aplicações do Zero com o Flask Várias aplicações web em Flask, com login, formulários validados, banco via ORM e publicação no Render. Python, web e dados">
+    <img class="capa" src="capas/43-flask-bootcamp-crie-aplicacoes-do-zero-com-o-flask.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/flask-bootcamp-crie-aplicacoes-do-zero-com-o-flask/">Flask Bootcamp - Crie Aplicações do Zero com o Flask</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,5</span> (103<span class="so-leitor"> avaliações</span>), 17 h</p>
+    <p>Python, web e dados</p>
+</li>
+<li class="curso" data-tema="Programar com IA" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="475" data-nota="4.4934" data-atualizado="2026-12-19" data-busca="Formação Claude Code, Codex e OpenClaw: Apps e Agentes 24/7 Reúne cinco temas em um curso e compara os agentes de programação atuais, ajudando a decidir qual usar em cada situação. Programar com IA OpenClaw Claude Code SDD OpenCode Jev Codex Dots">
+    <img class="capa" src="capas/05-agent-harness-coding-agentes-ia.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/agent-harness-coding-agentes-ia/">Formação Claude Code, Codex e OpenClaw: Apps e Agentes 24/7</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,4</span> (32<span class="so-leitor"> avaliações</span>), 12 h</p>
+    <p>Programar com IA</p>
+</li>
+<li class="curso" data-tema="IA local" data-idioma="Espanhol" data-nivel="Todos os níveis" data-alunos="402" data-nota="4.4009" data-atualizado="2026-12-11" data-busca="Formación LLM Local: Ollama, LM Studio y Hugging Face Versão em espanhol, mais curta, do curso sobre execução de modelos de IA no próprio computador. IA local Hugging Face LM Studio Ollama harness">
+    <img class="capa" src="capas/11-llm-local-ollama-lm-studio-hugging-face.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/llm-local-ollama-lm-studio-hugging-face/" lang="es">Formación LLM Local: Ollama, LM Studio y Hugging Face</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,3</span> (44<span class="so-leitor"> avaliações</span>), 5 h</p>
+    <p>IA local, em espanhol</p>
+</li>
+<li class="curso" data-tema="Programar com IA" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="356" data-nota="4.4550" data-atualizado="2026-10-13" data-busca="Codex: Programação Assistida por IA do Zero ao Avançado Guia do Codex da OpenAI: instalação em cada plataforma, comandos, escolha de plano e projetos reais. Programar com IA">
+    <img class="capa" src="capas/37-codex-programacao-assistida-por-ia.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/codex-programacao-assistida-por-ia/">Codex: Programação Assistida por IA do Zero ao Avançado</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,4</span> (45<span class="so-leitor"> avaliações</span>), 4 h</p>
+    <p>Programar com IA</p>
+</li>
+<li class="curso" data-tema="Negócios e governança" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="337" data-nota="4.4232" data-atualizado="2026-11-16" data-busca="Governança de Dados: Fundamentos e Práticas Base de governança de dados: papéis, qualidade, metadados e conformidade, tendo o DAMA-DMBOK como referência. Negócios e governança">
+    <img class="capa" src="capas/40-governanca-de-dados-fundamentos-e-praticas.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/governanca-de-dados-fundamentos-e-praticas/">Governança de Dados: Fundamentos e Práticas</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,4</span> (72<span class="so-leitor"> avaliações</span>), 3 h</p>
+    <p>Negócios e governança</p>
+</li>
+<li class="curso" data-tema="Programar com IA" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="336" data-nota="4.5730" data-atualizado="2026-12-08" data-busca="Spec Driven Development (SDD) na Prática com Claude Code Aplica o método SDD no Claude Code em dois projetos, um em Python e outro em JavaScript, da especificação à verificação. Programar com IA">
+    <img class="capa" src="capas/20-spec-driven-development-sdd-na-pratica-com-claude-code.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/spec-driven-development-sdd-na-pratica-com-claude-code/">Spec Driven Development (SDD) na Prática com Claude Code</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,6</span> (39<span class="so-leitor"> avaliações</span>), 2 h</p>
+    <p>Programar com IA</p>
+</li>
+<li class="curso" data-tema="Automação" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="299" data-nota="4.2848" data-atualizado="2026-10-13" data-busca="OpenClaw: Utilize o Agente de IA com Skills no Telegram Instalação do OpenClaw em um servidor e uso do agente pelo terminal e pelo Telegram, com diversas skills. Automação">
+    <img class="capa" src="capas/46-clawdbot-configure-seu-agente-de-ia-gratis-em-1-hora.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/clawdbot-configure-seu-agente-de-ia-gratis-em-1-hora/">OpenClaw: Utilize o Agente de IA com Skills no Telegram</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,1</span> (38<span class="so-leitor"> avaliações</span>), 2 h</p>
+    <p>Automação</p>
+</li>
+<li class="curso" data-tema="Segurança e monitoramento" data-idioma="Português" data-nivel="Intermediário" data-alunos="259" data-nota="4.4343" data-atualizado="2026-11-16" data-busca="IA Generativa e Cibersegurança: Riscos, Ataques e Defesa Panorama de como a IA muda a segurança digital, tanto nos golpes e ataques quanto na detecção e na defesa. Segurança e monitoramento">
+    <img class="capa" src="capas/22-ia-generativa-e-ciberseguranca-riscos-ataques-e-defesa.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/ia-generativa-e-ciberseguranca-riscos-ataques-e-defesa/">IA Generativa e Cibersegurança: Riscos, Ataques e Defesa</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,4</span> (45<span class="so-leitor"> avaliações</span>), 3 h</p>
+    <p>Segurança e monitoramento</p>
+</li>
+<li class="curso" data-tema="Negócios e governança" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="226" data-nota="4.6230" data-atualizado="2026-11-09" data-busca="Gestão de Força de Trabalho Híbrida: Humanos e Agentes de IA Para líderes: que tarefas delegar a agentes, como redesenhar fluxos e como medir equipes mistas. Negócios e governança">
+    <img class="capa" src="capas/47-gestao-de-forca-de-trabalho-hibrida-humanos-e-agentes-de-ia.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/gestao-de-forca-de-trabalho-hibrida-humanos-e-agentes-de-ia/">Gestão de Força de Trabalho Híbrida: Humanos e Agentes de IA</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,6</span> (52<span class="so-leitor"> avaliações</span>), 2 h</p>
+    <p>Negócios e governança</p>
+</li>
+<li class="curso" data-tema="Agentes e IA generativa" data-idioma="Português" data-nivel="Iniciante" data-alunos="208" data-nota="4.7268" data-atualizado="2026-10-16" data-busca="OpenAI Dots: Agente de IA no ChatGPT que Trabalha por Você Curso rápido, sem programação, para montar no ChatGPT um assistente que ajuda com emails, agenda e pesquisas. Agentes e IA generativa Delegação quatro projetos memória limites e segurança">
+    <img class="capa" src="capas/14-openai-dots.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/openai-dots/">OpenAI Dots: Agente de IA no ChatGPT que Trabalha por Você</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,9</span> (24<span class="so-leitor"> avaliações</span>), 1 h</p>
+    <p>Agentes e IA generativa</p>
+</li>
+<li class="curso" data-tema="Agentes e IA generativa" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="202" data-nota="4.5258" data-atualizado="2026-11-16" data-busca="LlamaIndex : Crie Agentes de IA e Apps com LLMs Projetos com LlamaIndex: chatbots em Gradio, perguntas sobre tabelas e um assistente para banco de dados. Agentes e IA generativa">
+    <img class="capa" src="capas/35-llamaindex-crie-agentes-de-ia-e-apps-com-llms.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/llamaindex-crie-agentes-de-ia-e-apps-com-llms/">LlamaIndex : Crie Agentes de IA e Apps com LLMs</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,5</span> (19<span class="so-leitor"> avaliações</span>), 12 h</p>
+    <p>Agentes e IA generativa</p>
+</li>
+<li class="curso" data-tema="IA local" data-idioma="Inglês" data-nivel="Todos os níveis" data-alunos="197" data-nota="4.2047" data-atualizado="2026-12-11" data-busca="Ollama: Run Local LLMs Offline and Privately for Free Edição em inglês do curso de Ollama: IA local em notebook de 8 GB, com um primeiro projeto de RAG. IA local">
+    <img class="capa" src="capas/27-ollama-local-llm-hugging-face-rag-python.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/ollama-local-llm-hugging-face-rag-python/" lang="en">Ollama: Run Local LLMs Offline and Privately for Free</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 3,7</span> (14<span class="so-leitor"> avaliações</span>), 3 h</p>
+    <p>IA local, em inglês</p>
+</li>
+<li class="curso" data-tema="Negócios e governança" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="154" data-nota="4.4337" data-atualizado="2026-11-16" data-busca="IA Generativa para Negócios e Líderes Executivos Visão executiva da IA generativa: escolher modelos, achar oportunidades na empresa e apoiar decisões. Negócios e governança">
+    <img class="capa" src="capas/56-ia-generativa-para-negocios-e-lideres-executivos.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/ia-generativa-para-negocios-e-lideres-executivos/">IA Generativa para Negócios e Líderes Executivos</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,3</span> (31<span class="so-leitor"> avaliações</span>), 3 h</p>
+    <p>Negócios e governança</p>
+</li>
+<li class="curso" data-tema="Negócios e governança" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="149" data-nota="4.6730" data-atualizado="2026-11-16" data-busca="Governança de IA Generativa nas Organizações Orienta gestores a definir papéis, políticas e controles para o uso de IA, levando em conta leis como o AI Act europeu. Negócios e governança">
+    <img class="capa" src="capas/39-governanca-de-ia-generativa-nas-organizacoes.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/governanca-de-ia-generativa-nas-organizacoes/">Governança de IA Generativa nas Organizações</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,7</span> (33<span class="so-leitor"> avaliações</span>), 3 h</p>
+    <p>Negócios e governança</p>
+</li>
+<li class="curso" data-tema="Programar com IA" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="144" data-nota="4.2868" data-atualizado="2026-12-18" data-busca="Spec Driven Development (SDD) com OpenSpec e OpenCode Propõe especificar antes de gerar código, com um ciclo de mudanças no OpenSpec que funciona com diferentes modelos de IA. Programar com IA">
+    <img class="capa" src="capas/18-spec-driven-development-openspec-opencode.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/spec-driven-development-openspec-opencode/">Spec Driven Development (SDD) com OpenSpec e OpenCode</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 3,8</span> (12<span class="so-leitor"> avaliações</span>), 3 h</p>
+    <p>Programar com IA</p>
+</li>
+<li class="curso" data-tema="Agentes e IA generativa" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="136" data-nota="4.4545" data-atualizado="2026-10-13" data-busca="Dominando o Vertex AI: Machine Learning, RAG e Vertex Studio Introdução à plataforma de IA do Google Cloud: preparo de dados, treino de modelos, busca vetorial e apps no Studio. Agentes e IA generativa">
+    <img class="capa" src="capas/42-dominando-o-vertex-ai.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/dominando-o-vertex-ai/">Dominando o Vertex AI: Machine Learning, RAG e Vertex Studio</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,3</span> (20<span class="so-leitor"> avaliações</span>), 3 h</p>
+    <p>Agentes e IA generativa</p>
+</li>
+<li class="curso" data-tema="Programar com IA" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="114" data-nota="4.5859" data-atualizado="2026-11-18" data-busca="OpenCode: Agente de Código Grátis com IA Local Apresenta o OpenCode, agente de programação aberto, ligado a modelos locais ou pagos. O projeto é um app desktop em Electron. Programar com IA">
+    <img class="capa" src="capas/17-opencode-agente-de-codigo.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/opencode-agente-de-codigo/">OpenCode: Agente de Código Grátis com IA Local</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,6</span> (10<span class="so-leitor"> avaliações</span>), 3 h</p>
+    <p>Programar com IA</p>
+</li>
+<li class="curso" data-tema="Automação" data-idioma="Português" data-nivel="Intermediário" data-alunos="107" data-nota="4.5415" data-atualizado="2026-10-13" data-busca="Kestra e Python Rápido - Automação na Prática Orquestração de tarefas com Kestra em Docker: fluxos em YAML, scripts Python, APIs e agendamentos. Automação">
+    <img class="capa" src="capas/55-kestra-e-python-rapido-automacao-na-pratica.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/kestra-e-python-rapido-automacao-na-pratica/">Kestra e Python Rápido - Automação na Prática</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,5</span> (18<span class="so-leitor"> avaliações</span>), 3 h</p>
+    <p>Automação</p>
+</li>
+<li class="curso" data-tema="Segurança e monitoramento" data-idioma="Português" data-nivel="Intermediário" data-alunos="71" data-nota="4.4409" data-atualizado="2026-08-23" data-busca="IA Generativa para Analistas de SOC: Do Alerta ao Relatório Para quem atua em centros de segurança: triagem de alertas, resposta a incidentes e relatórios com IA, sob controle do analista. Segurança e monitoramento">
+    <img class="capa" src="capas/25-ia-generativa-chatgpt-para-analistas-de-soc.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/ia-generativa-chatgpt-para-analistas-de-soc/">IA Generativa para Analistas de SOC: Do Alerta ao Relatório</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,2</span> (11<span class="so-leitor"> avaliações</span>), 2 h</p>
+    <p>Segurança e monitoramento</p>
+</li>
+<li class="curso" data-tema="Negócios e governança" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="54" data-nota="4.5948" data-atualizado="2026-11-16" data-busca="Responsible AI&amp;AI Ethics: IA Ética para Negócios e Sociedade Discute os riscos e impactos da IA e mostra como transformar princípios éticos em diretrizes internas. Negócios e governança">
+    <img class="capa" src="capas/45-responsible-ai-e-ai-ethics-ia-etica-para-negocios-e-sociedade.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/responsible-ai-e-ai-ethics-ia-etica-para-negocios-e-sociedade/">Responsible AI&amp;AI Ethics: IA Ética para Negócios e Sociedade</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,6</span> (9<span class="so-leitor"> avaliações</span>), 4 h</p>
+    <p>Negócios e governança</p>
+</li>
+<li class="curso" data-tema="Segurança e monitoramento" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="48" data-nota="4.5899" data-atualizado="2026-12-01" data-busca="Datadog do Zero: Ache o Problema Antes do Cliente Primeiros passos em observabilidade com Datadog, incluindo a investigação de um incidente do alerta à causa. Segurança e monitoramento">
+    <img class="capa" src="capas/49-datadog-do-zero-observabilidade-e-monitoramento.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/datadog-do-zero-observabilidade-e-monitoramento/">Datadog do Zero: Ache o Problema Antes do Cliente</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,7</span> (2<span class="so-leitor"> avaliações</span>), 2 h</p>
+    <p>Segurança e monitoramento</p>
+</li>
+<li class="curso" data-tema="IA local" data-idioma="Alemão" data-nivel="Todos os níveis" data-alunos="42" data-nota="4.5438" data-atualizado="2026-09-24" data-busca="Ollama: Lokale LLMs offline, privat und kostenlos nutzen Curso em alemão sobre IA local com Ollama, pensado para notebooks comuns sem placa de vídeo dedicada. IA local Modelos abertos Hugging Face Ollama">
+    <img class="capa" src="capas/13-ollama-lokale-llm-hugging-face-rag-python.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/ollama-lokale-llm-hugging-face-rag-python/" lang="de">Ollama: Lokale LLMs offline, privat und kostenlos nutzen</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,3</span> (3<span class="so-leitor"> avaliações</span>), 3 h</p>
+    <p>IA local, em alemão</p>
+</li>
+<li class="curso" data-tema="Negócios e governança" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="34" data-nota="4.6338" data-atualizado="2026-01-29" data-busca="Guia Prático do Nômade Digital: Trabalho e Viagens Planejamento para trabalhar viajando: custos, escolha de cidades, vagas remotas, freelas e portfólio. Negócios e governança">
+    <img class="capa" src="capas/53-guia-pratico-do-nomade-digital-trabalho-e-viagens.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/guia-pratico-do-nomade-digital-trabalho-e-viagens/">Guia Prático do Nômade Digital: Trabalho e Viagens</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 5,0</span> (3<span class="so-leitor"> avaliações</span>), 4 h</p>
+    <p>Negócios e governança</p>
+</li>
+<li class="curso" data-tema="Agentes e IA generativa" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="28" data-nota="4.6174" data-atualizado="2026-09-26" data-busca="Jev (TypeSafe): O Modelo de Decisão para seus LLMs Minicurso sobre o Jev, modelo que decide para qual LLM enviar cada tarefa, acessado pelo OpenRouter. Agentes e IA generativa">
+    <img class="capa" src="capas/41-jev-typesafe-o-modelo-de-decisao-para-seus-llms.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/jev-typesafe-o-modelo-de-decisao-para-seus-llms/">Jev (TypeSafe): O Modelo de Decisão para seus LLMs</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,8</span> (4<span class="so-leitor"> avaliações</span>), 1 h</p>
+    <p>Agentes e IA generativa</p>
+</li>
+<li class="curso" data-tema="Negócios e governança" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="23" data-nota="4.5990" data-atualizado="2026-08-13" data-busca="Fala a Minha Língua: Negociação Entre Áreas com IA Treino de comunicação no trabalho em que a IA interpreta colegas de TI, Marketing, RH e Analytics. Negócios e governança">
+    <img class="capa" src="capas/44-fala-a-minha-lingua-negociacao-entre-areas-com-ia.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/fala-a-minha-lingua-negociacao-entre-areas-com-ia/">Fala a Minha Língua: Negociação Entre Áreas com IA</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 5,0</span> (1<span class="so-leitor"> avaliação</span>), 2 h</p>
+    <p>Negócios e governança</p>
+</li>
+<li class="curso" data-tema="Programar com IA" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="21" data-nota="4.6036" data-atualizado="2026-12-18" data-busca="Crie com Claude: Sites 3D, Slides e Vídeos Profissionais Usa Claude Code e Skills para produzir material visual: apresentações animadas, uma landing page 3D e vídeo promocional com Remotion. Programar com IA">
+    <img class="capa" src="capas/16-crie-com-claude-sites-3d-slides-videos.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/crie-com-claude-sites-3d-slides-videos/">Crie com Claude: Sites 3D, Slides e Vídeos Profissionais</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,9</span> (2<span class="so-leitor"> avaliações</span>), 3 h</p>
+    <p>Programar com IA</p>
+</li>
+<li class="curso" data-tema="Programar com IA" data-idioma="Espanhol" data-nivel="Todos os níveis" data-alunos="21" data-nota="4.5530" data-atualizado="2026-12-08" data-busca="Kiro en la práctica: programa con IA guiada por specs Em espanhol. Apresenta o Kiro, ambiente da AWS que parte de requisitos escritos para gerar, depurar e testar código. Programar com IA">
+    <img class="capa" src="capas/50-kiro-aws.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/kiro-aws/" lang="es">Kiro en la práctica: programa con IA guiada por specs</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,4</span> (3<span class="so-leitor"> avaliações</span>), 2 h</p>
+    <p>Programar com IA, em espanhol</p>
+</li>
+<li class="curso" data-tema="IA local" data-idioma="Francês" data-nivel="Todos os níveis" data-alunos="15" data-nota="4.5990" data-atualizado="2026-09-24" data-busca="Ollama : Exécutez des LLM en local, hors ligne et gratuit Edição em francês do curso de Ollama, com modelos do Hugging Face e RAG em computadores simples. IA local">
+    <img class="capa" src="capas/32-ollama-llm-local-hugging-face-rag-python.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/ollama-llm-local-hugging-face-rag-python/" lang="fr">Ollama : Exécutez des LLM en local, hors ligne et gratuit</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 5,0</span> (1<span class="so-leitor"> avaliação</span>), 3 h</p>
+    <p>IA local, em francês</p>
+</li>
+<li class="curso" data-tema="Segurança e monitoramento" data-idioma="Português" data-nivel="Todos os níveis" data-alunos="13" data-nota="4.5731" data-atualizado="2026-09-30" data-busca="Segurança Digital na Prática: Proteja-se de Golpes Segurança para o dia a dia: reconhecer golpes, cuidar das senhas e saber agir se uma conta for invadida. Segurança e monitoramento">
+    <img class="capa" src="capas/48-seguranca-digital-na-pratica-proteja-se-de-golpes.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/seguranca-digital-na-pratica-proteja-se-de-golpes/">Segurança Digital na Prática: Proteja-se de Golpes</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 4,6</span> (5<span class="so-leitor"> avaliações</span>), 2 h</p>
+    <p>Segurança e monitoramento</p>
+</li>
+<li class="curso" data-tema="Agentes e IA generativa" data-idioma="Espanhol" data-nivel="Todos os níveis" data-alunos="11" data-nota="4.6172" data-atualizado="2025-07-08" data-busca="MCP Rápido y Práctico: Todo lo que Necesitas Saber en 1 Día Versão em espanhol, condensada, do curso de MCP com servidores, clientes e projetos. Agentes e IA generativa">
+    <img class="capa" src="capas/54-mcp-rapido.jpg" alt="" width="480" height="270" loading="lazy">
+    <h3><a href="https://www.udemy.com/course/mcp-rapido/" lang="es">MCP Rápido y Práctico: Todo lo que Necesitas Saber en 1 Día</a></h3>
+    <p><span class="nota"><span aria-hidden="true">★</span><span class="so-leitor">Nota</span> 5,0</span> (2<span class="so-leitor"> avaliações</span>), 2 h</p>
+    <p>Agentes e IA generativa, em espanhol</p>
+</li>
+<!-- /gerado:cursos -->
+                </ul>
+                <p class="vazio" hidden>Nenhum curso combina com essa busca. Tente outra palavra ou limpe os filtros.</p>
+                <nav class="paginacao" aria-label="Páginas de cursos" hidden></nav>
+            </div>
+        </section>
+
+        <section class="secao secao-sobre" id="sobre">
+            <div class="container sobre">
+                <img class="foto" src="foto.jpg" alt="Rodrigo Macedo" width="200" height="200" loading="lazy">
+                <div>
+                    <h2>Sobre o Rodrigo</h2>
+<!-- gerado:perfil -->
+<p class="titulo-perfil">Instrutor GenAI | Especialista LLM | Developer</p>
+<p>Ensina IA generativa com foco em projetos práticos: ferramentas Claude e Cursor, aplicações LLM em Python, agentes, automação com n8n, modelos locais, análise de dados e no-code.</p>
+<!-- /gerado:perfil -->
+                </div>
+            </div>
+        </section>
+
+        <section class="secao" id="contato">
+            <div class="container contato">
+                <h2>Contato</h2>
+                <p>Ficou com alguma dúvida sobre os cursos? Fale comigo pelo LinkedIn.</p>
+<!-- gerado:contato -->
+<a class="botao" href="https://linkedin.com/in/rodrigomacedodev">Abrir LinkedIn</a>
+<ul class="links">
+    <li><a href="https://www.udemy.com/user/rodrigomacedo5/">Udemy</a></li>
+    <li><a href="https://www.youtube.com/@rodrigomacedo9555">YouTube</a></li>
+    <li><a href="https://www.instagram.com/rodrigocbmacedo">Instagram</a></li>
+    <li><a href="https://rcbmdev.github.io/Cursos_portfolio/">Site pessoal</a></li>
+</ul>
+<!-- /gerado:contato -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container rodape-conteudo">
+            <p>© 2026 Rodrigo Macedo</p>
+            <p><!-- gerado:coleta -->Notas, matrículas e durações consultadas na Udemy em 27/12/2026.<!-- /gerado:coleta --></p>
+        </div>
+    </footer>
+</body>
+</html>
